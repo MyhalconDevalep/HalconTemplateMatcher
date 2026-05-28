@@ -1,0 +1,10 @@
+.vs/
+build_verify/
+GitHubUpload/
+HalconTemplateMatcher-GitHubUpload.zip
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
